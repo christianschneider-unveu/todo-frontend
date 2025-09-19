@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meine Aufgabenliste</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>📝 Meine Aufgaben</h1>
+    <p class="sub">Eine kleine, statische Frontend‑App (ohne Backend).</p>
+  </header>
+
+  <main class="container">
+    <form id="new-task-form" aria-label="Neue Aufgabe anlegen">
+      <input id="task-input" type="text" placeholder="Neue Aufgabe eingeben…" aria-label="Aufgabentext" required />
+      <button type="submit" aria-label="Aufgabe hinzufügen">Hinzufügen</button>
+    </form>
+
+    <section class="controls" aria-label="Filter und Aktionen">
+      <div class="filters" role="group" aria-label="Filter">
+        <button data-filter="all" class="active">Alle</button>
+        <button data-filter="open">Offen</button>
+        <button data-filter="done">Erledigt</button>
+      </div>
+      <button id="clear-done" class="ghost">Erledigte löschen</button>
+    </section>
+
+    <ul id="task-list" aria-live="polite" aria-label="Aufgabenliste"></ul>
+  </main>
+
+  <footer class="container foot">
+    <small>Speichert lokal im Browser (localStorage). Keine Server‑Daten.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
